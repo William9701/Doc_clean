@@ -136,6 +136,6 @@ Backend Python Engineer | AI & Document Processing Specialist
 
 ---
 
-**Built for Kramasoft Assignment - November 2024**
+**Built for Kramasoft Assignment - November 2025**
 
 *Ready for production. Ready to make an impact.* 🚀
